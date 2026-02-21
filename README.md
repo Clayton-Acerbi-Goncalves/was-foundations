@@ -9,3 +9,9 @@
 
 ## Goal
 Build a secure AWS foundation for DevOps projects.
+
+## Day 2 – Billing & Cost Control
+- Billing currency set to GBP
+- Payment method configured
+- Monthly budget created (£5)
+- Email alerts enabled
